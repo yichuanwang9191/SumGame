@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Noto+Serif+SC:wght@700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-ninja: "ZCOOL KuaiLe", cursive;
+  --font-manga: "Noto Serif SC", serif;
+  --color-naruto-orange: #FF9800;
+  --color-naruto-blue: #1A237E;
+  --color-leaf-green: #4CAF50;
+  --color-scroll-paper: #E0C9A6;
+}
